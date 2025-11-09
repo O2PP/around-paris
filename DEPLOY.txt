@@ -1,0 +1,55 @@
+===========================================
+  arOund - Instructions de Déploiement
+===========================================
+
+ÉTAPE 1 : Télécharge le code
+-----------------------------
+1. Télécharge "around-app.tar.gz" depuis Obvious
+2. Extrais-le (double-clic)
+3. Tu obtiens un dossier "around-app/"
+
+ÉTAPE 2 : Upload sur GitHub
+-----------------------------
+1. Va sur https://github.com/new
+2. Repository name: around-paris
+3. Public ou Private: ton choix
+4. NE COCHE PAS "Add README"
+5. Create repository
+6. Clique sur "uploading an existing file"
+7. Glisse-dépose TOUT le contenu de "around-app/"
+8. Commit changes
+
+ÉTAPE 3 : Déploie sur Vercel
+-----------------------------
+1. Va sur https://vercel.com/new
+2. Import Git Repository
+3. Connecte GitHub si demandé
+4. Choisis "around-paris"
+5. Import
+
+ÉTAPE 4 : Configure
+-----------------------------
+1. Project Name: around-paris
+2. Environment Variables:
+   - Clique pour déplier
+   - Name: NEXT_PUBLIC_MAPBOX_TOKEN
+   - Value: [COLLE TON TOKEN MAPBOX ICI]
+   - Add
+3. Deploy (bouton bleu)
+
+ÉTAPE 5 : Attends 2 minutes
+-----------------------------
+Vercel build et déploie...
+
+ÉTAPE 6 : C'est en ligne ! 🎉
+-----------------------------
+URL: https://around-paris.vercel.app
+
+Ouvre sur ton téléphone et installe comme app !
+
+===========================================
+
+Besoin d'aide ? Lis le document complet dans Obvious :
+"arOund - Déploiement Sans Coder (GitHub + Vercel)"
+
+===========================================
